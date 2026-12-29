@@ -1,0 +1,5 @@
+# dsh-bili-notes：向 profile 插入一个 Host 插件行。
+# 用 DSH 插件管理器安装本目录后生效；无需修改其他插件。
+- insert:
+    - id: dsh-bili-notes
+      name: 'dsh-bili-notes'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Bilibili study notes",
+    "description": "v1.5: run /note <video URL> [folder] to get a standalone PDF study note. Adds background tasks with stage progress, cancellation and retry, a settings and health page, transcript proofreading, revision-based regeneration, and generation history with versions. Direct Bilibili links still work. Old PDFs are never overwritten. Requires a working DSH model, Edge or Chrome, and a local Whisper runtime/model when subtitles are unavailable."
+  }
+}
