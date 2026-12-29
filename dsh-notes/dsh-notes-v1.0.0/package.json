@@ -1,0 +1,44 @@
+{
+  "name": "dsh-bili-notes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "发送一个 B 站视频链接，自动读取字幕或本地转写，整理成结构化学习笔记，并为该视频生成独立 PDF 存进对应课程工作夹。",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "scripts",
+    "assets",
+    "locale",
+    "tests",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5",
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "bilibili",
+    "study-notes",
+    "pdf",
+    "whisper"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

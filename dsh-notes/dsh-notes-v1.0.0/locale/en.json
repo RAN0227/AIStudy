@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Bilibili study notes",
+    "description": "Send one Bilibili video link to get a standalone PDF of structured study notes. The plugin reads official subtitles when usable, otherwise transcribes the audio locally with Whisper, and checks keyframes on demand. Notes are saved in a reusable course-type workspace folder without overwriting an existing PDF. It needs a working DSH chat model and Microsoft Edge or Chrome; first transcription downloads a local runtime and Whisper model. Only process content you may lawfully access."
+  }
+}
