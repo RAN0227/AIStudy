@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Study notes",
+    "description": "v1.5.1: run /note <video URL> [destination folder] [file name] to get a standalone PDF study note. Supports Bilibili and generic public video sources; a file name is optional and is generated automatically when omitted. Includes background tasks, progress, cancellation and retry, study-notes settings and health page, transcript proofreading, revision regeneration, history and versions. Old PDFs are never overwritten. Requires a DSH model, Edge/Chrome, and yt-dlp plus a local Whisper runtime for generic sources without captions."
+  }
+}
