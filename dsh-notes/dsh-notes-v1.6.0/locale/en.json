@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Study notes",
+    "description": "v1.6.0: adds a left-sidebar Course center window, local full-text search, multi-part/series batching with a separate course overview PDF, evidence-checked flashcards/quiz with spaced review and export, and safe record/version management (recycle bin, restore, course reassignment, optional cleanup). Existing /note commands, PDFs, data and proofreading remain compatible. PDFs are kept by default; deleting a PDF requires an explicit opt-in and path + sha256 verification. Requires DSH 0.4.0-rc.1, a DSH model, Edge/Chrome, and yt-dlp plus a local Whisper runtime for generic sources without captions."
+  }
+}

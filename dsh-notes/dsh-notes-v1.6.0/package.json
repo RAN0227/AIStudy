@@ -1,0 +1,55 @@
+{
+  "name": "dsh-notes",
+  "version": "1.6.0",
+  "private": true,
+  "description": "把 B 站及通用公开视频链接整理成结构化学习笔记和独立 PDF；v1.6 新增左侧栏课程中心、全文检索、系列批处理、闪卡与复习、安全的记录/版本管理。",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "scripts",
+    "assets",
+    "locale",
+    "tests",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1",
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "bilibili",
+    "yt-dlp",
+    "study-notes",
+    "course-center",
+    "flashcards",
+    "spaced-repetition",
+    "pdf",
+    "whisper"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["slots", "locale"]
+    }
+  }
+}
