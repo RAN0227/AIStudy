@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Study notes",
+    "description": "v1.7.0: redesigns the Course center with a fixed secondary navigation, a Continue learning home, consistent page layouts and narrow-window support; lets Batch choose a final destination through the DSH native directory picker with server-side validation, a frozen per-batch destination, pre-run checks and no silent fallback; adds batch record recycling, restore and guards while keeping PDFs, overviews, caches and study packs; adds select-all for the current page and explicit all filtered results in Settings with eligibility previews. No new AI features. Existing /note, PDFs, tasks and study data stay compatible."
+  }
+}
